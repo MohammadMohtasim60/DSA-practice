@@ -10,6 +10,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0136-single-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0136-single-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0622-design-circular-queue](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0622-design-circular-queue/) | Medium |
@@ -31,6 +32,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
 | [0257-binary-tree-paths](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0257-binary-tree-paths/) | Easy |
@@ -184,4 +186,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
