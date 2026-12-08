@@ -35,6 +35,7 @@
 | [0014-longest-common-prefix](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
+| [0205-isomorphic-strings](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0257-binary-tree-paths](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0257-binary-tree-paths/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -172,6 +173,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0205-isomorphic-strings](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
