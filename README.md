@@ -37,6 +37,7 @@
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
 | [0205-isomorphic-strings](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0257-binary-tree-paths](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0257-binary-tree-paths/) | Easy |
+| [0709-to-lower-case](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0709-to-lower-case/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
