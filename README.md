@@ -29,6 +29,7 @@
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0007-reverse-integer/) | Medium |
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
+| [0507-perfect-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0507-perfect-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
