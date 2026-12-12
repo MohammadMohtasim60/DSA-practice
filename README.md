@@ -40,6 +40,7 @@
 | [0205-isomorphic-strings](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0257-binary-tree-paths](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0709-to-lower-case](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0709-to-lower-case/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -198,4 +199,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0014-longest-common-prefix/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
 <!---LeetCode Topics End-->
