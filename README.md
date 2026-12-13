@@ -42,6 +42,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0709-to-lower-case](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0709-to-lower-case/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
