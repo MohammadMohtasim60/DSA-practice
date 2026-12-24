@@ -33,6 +33,7 @@
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0007-reverse-integer/) | Medium |
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
+| [0319-bulb-switcher](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0507-perfect-number/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
@@ -232,4 +233,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
