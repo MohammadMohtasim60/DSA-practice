@@ -26,6 +26,7 @@
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -34,6 +35,7 @@
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
 | [0507-perfect-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0507-perfect-number/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
+| [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -218,4 +220,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
 <!---LeetCode Topics End-->
