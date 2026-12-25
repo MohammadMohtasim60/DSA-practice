@@ -22,6 +22,7 @@
 | [1672-richest-customer-wealth](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1929-concatenation-of-array](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1929-concatenation-of-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -70,6 +71,7 @@
 | [0155-min-stack](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -237,4 +239,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0319-bulb-switcher/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
