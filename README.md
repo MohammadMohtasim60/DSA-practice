@@ -37,6 +37,7 @@
 | [0319-bulb-switcher](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0507-perfect-number/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
+| [2169-count-operations-to-obtain-zero](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2427-number-of-common-factors](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2427-number-of-common-factors/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -61,6 +62,7 @@
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1929-concatenation-of-array](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1929-concatenation-of-array/) | Easy |
+| [2169-count-operations-to-obtain-zero](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
