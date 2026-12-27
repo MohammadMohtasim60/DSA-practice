@@ -21,6 +21,7 @@
 | [1572-matrix-diagonal-sum](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1929-concatenation-of-array](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -207,6 +208,7 @@
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -248,4 +250,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 <!---LeetCode Topics End-->
