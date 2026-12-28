@@ -10,6 +10,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0136-single-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0136-single-number/) | Easy |
@@ -195,6 +196,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0001-two-sum/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0205-isomorphic-strings](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
