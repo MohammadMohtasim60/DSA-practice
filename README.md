@@ -35,6 +35,7 @@
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0007-reverse-integer/) | Medium |
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
+| [0231-power-of-two](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 | [0319-bulb-switcher](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0507-perfect-number/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
@@ -59,6 +60,7 @@
 | ------- | ------- |
 | [0067-add-binary](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0067-add-binary/) | Easy |
 | [0136-single-number](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0136-single-number/) | Easy |
+| [0231-power-of-two](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -254,4 +256,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
