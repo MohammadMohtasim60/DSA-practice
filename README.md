@@ -81,6 +81,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0155-min-stack](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0234-palindrome-linked-list/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
@@ -93,6 +94,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0622-design-circular-queue](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0641-design-circular-deque/) | Medium |
 ## Design
@@ -210,6 +212,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -270,6 +273,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0231-power-of-two/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
