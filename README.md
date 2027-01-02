@@ -57,6 +57,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0459-repeated-substring-pattern](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0709-to-lower-case](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0709-to-lower-case/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3894-traffic-signal-color](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
@@ -209,6 +210,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0205-isomorphic-strings](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/MohammadMohtasim60/DSA-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
